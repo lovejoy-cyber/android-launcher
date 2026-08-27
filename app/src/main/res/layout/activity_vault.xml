@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black_true"
+    android:paddingTop="40dp"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SECURE_VAULT"
+        android:textColor="@color/matrix_green_bright"
+        android:textSize="20sp"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.08" />
+
+    <TextView
+        android:id="@+id/vaultStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="root@lovejoy:~/vault# locked"
+        android:textColor="@color/matrix_green_dim"
+        android:textSize="12sp"
+        android:fontFamily="monospace" />
+
+    <EditText
+        android:id="@+id/vaultContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_search_bar"
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:textColor="@color/matrix_green_bright"
+        android:textColorHint="@color/hint_gray"
+        android:hint="authenticate to unlock…"
+        android:fontFamily="monospace"
+        android:textSize="14sp"
+        android:inputType="textMultiLine"
+        android:enabled="false" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/vaultSaveButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_terminal_button"
+            android:gravity="center"
+            android:padding="14dp"
+            android:text="SAVE (biometric)"
+            android:textColor="@color/matrix_green"
+            android:fontFamily="monospace"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/vaultCloseButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_terminal_button"
+            android:gravity="center"
+            android:padding="14dp"
+            android:text="LOCK &amp; EXIT"
+            android:textColor="@color/matrix_green"
+            android:fontFamily="monospace"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+</LinearLayout>

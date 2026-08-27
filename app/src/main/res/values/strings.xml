@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LOVEJOY</string>
+    <string name="boot_header">L O V E J O Y _ O S</string>
+    <string name="boot_subtext">root@lovejoy:~# system online</string>
+    <string name="search_hint">user@lovejoy:~$ search…</string>
+    <string name="swipe_hint">▲ swipe up for all apps ▲</string>
+    <string name="no_results">no such file or directory</string>
+</resources>

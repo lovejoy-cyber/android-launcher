@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_true">#FF000000</color>
+    <color name="black_panel">#DD050805</color>
+    <color name="matrix_green">#FF00FF41</color>
+    <color name="matrix_green_dim">#8000FF41</color>
+    <color name="matrix_green_bright">#FFB2FFB2</color>
+    <color name="terminal_amber">#FFFFB000</color>
+    <color name="alert_red">#FFFF3131</color>
+    <color name="border_green">#5500FF41</color>
+    <color name="hint_gray">#6600FF41</color>
+</resources>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_true">
+
+    <com.lovejoy.launcher.MatrixRainView
+        android:id="@+id/matrixRain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="48dp"
+        android:paddingBottom="32dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <!-- boot header -->
+        <TextView
+            android:id="@+id/bootHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/boot_header"
+            android:textColor="@color/matrix_green"
+            android:textSize="15sp"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.05" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/boot_subtext"
+            android:textColor="@color/matrix_green_dim"
+            android:textSize="11sp"
+            android:fontFamily="monospace" />
+
+        <!-- Live telemetry HUD: real hardware readouts, not decoration -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_dock_panel"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/battTelemetryText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="BATT --"
+                android:textColor="@color/matrix_green"
+                android:textSize="10sp"
+                android:fontFamily="monospace" />
+
+            <TextView
+                android:id="@+id/netTelemetryText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.4"
+                android:text="NET --"
+                android:textColor="@color/matrix_green"
+                android:textSize="10sp"
+                android:fontFamily="monospace"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/integrityChipText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="INTEGRITY --"
+                android:textColor="@color/matrix_green"
+                android:textSize="10sp"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <com.lovejoy.launcher.SensorHudView
+            android:id="@+id/sensorHud"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="6dp" />
+
+        <TextView
+            android:id="@+id/storageTelemetryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="STORAGE --"
+            android:textColor="@color/matrix_green_dim"
+            android:textSize="10sp"
+            android:fontFamily="monospace" />
+
+        <!-- clock, centered in remaining space -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/clockText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="@color/matrix_green_bright"
+                android:textSize="64sp"
+                android:fontFamily="monospace"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/dateText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="MON 01 JAN"
+                android:textColor="@color/matrix_green"
+                android:textSize="14sp"
+                android:fontFamily="monospace"
+                android:letterSpacing="0.1" />
+        </LinearLayout>
+
+        <!-- Secure vault: hardware-backed, fingerprint-gated -->
+        <TextView
+            android:id="@+id/vaultButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/bg_terminal_button"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="🔒 SECURE VAULT"
+            android:textColor="@color/matrix_green_bright"
+            android:fontFamily="monospace"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- dock: quick-launch serious buttons -->
+        <LinearLayout
+            android:id="@+id/dockPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_dock_panel"
+            android:padding="10dp"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/swipeHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="@string/swipe_hint"
+            android:textColor="@color/hint_gray"
+            android:textSize="11sp"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+</FrameLayout>
